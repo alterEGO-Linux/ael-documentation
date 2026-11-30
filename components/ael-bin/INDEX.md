@@ -1,5 +1,7 @@
 <!--
+# -----------------------------------------------------------------------------
 # AEL//bin README
+# -----------------------------------------------------------------------------
 # author     : Pascal Malouin (https://github.com/EGOUID0)
 # assited by : ChatGPT (OpenAI)
 # project    : https://github.com/alterEGO-Linux/ael-documentation
@@ -35,6 +37,7 @@ Outside this ecosystem, we recommand installing in `~/.local/bin/`.
 |[elevate](commands/elevate.md)|Repeats last command with sudo, if forgotten.|
 |[emojis](commands/emojis.md)|Provides an interactive emoji picker for the terminal using `ael-fuzz`.|
 |[extractor](commands/extractor.md)|Compressed files universal extractor.|
+|[geoip](commands/geopip.md)|A lightweight Python command-line utility for retrieving IP address geolocation and network information using [ip-api.com](https://ip-api.com/).|
 |[network-switch](commands/network-switch.md)|Enable or disable network connectivity.|
 |[pacman-reset](commands/pacman-reset.md)|Re-initialize pacman sync, mirrorlist and keyring.|
 |[processes](commands/processes.md)|Displays a detailed list of all currently running processes.|
