@@ -1,14 +1,12 @@
 <!--
-=============================================================================== 
-INFO
-===============================================================================
-[/ael-documentation/README.md]
+# -----------------------------------------------------------------------------
+# ael-documentation
+# -----------------------------------------------------------------------------
 
-Author      : Pascal Malouin (https://github.com/alterEGO-Linux)
-Created     : 2026-09-30 20:00:29 UTC
-Updated     : 2026-09-30 20:00:29 UTC
-Description : AEL//documentation README.
--------------------------------------------------------------------------------
+author      : Pascal Malouin (https://github.com/EGOUID0
+assisted by : ChatGPT (OpenAI)
+created     : 2026-09-30
+description : AEL//documentation README.
 -->
 
 # AlterEGO Linux Documentation
@@ -32,6 +30,7 @@ New to AlterEGO Linux?
 |[AEL//Barcode](components/ael-barcode/INDEX.md)|Universal streaming barcode decoder for images and PDF documents.|
 |[AEL//Bin](components/ael-bin/INDEX.md)|Collection of small command-line utilities|
 |[AEL//containers](components/ael-containers/INDEX.md)|TOML-driven Docker container runner for the AEL ecosytem.|
+|[AEL//fuzz](components/ael-fuzz/README.md)|Fuzzing application.|
 |**DESKTOP**||
 |[AEL//Bar](components/ael-bar/INDEX.md)|Quickshell desktop bar and applets.|
 |**OTHERS**||
