@@ -37,6 +37,7 @@ Outside this ecosystem, we recommand installing in `~/.local/bin/`.
 |[elevate](commands/elevate.md)|Repeats last command with sudo, if forgotten.|
 |[emojis](commands/emojis.md)|Provides an interactive emoji picker for the terminal using `ael-fuzz`.|
 |[extractor](commands/extractor.md)|Compressed files universal extractor.|
+|[find-ls](commands/find-ls.md)|Simple file find and list.|
 |[geoip](commands/geopip.md)|A lightweight Python command-line utility for retrieving IP address geolocation and network information using [ip-api.com](https://ip-api.com/).|
 |[network-switch](commands/network-switch.md)|Enable or disable network connectivity.|
 |[pacman-reset](commands/pacman-reset.md)|Re-initialize pacman sync, mirrorlist and keyring.|

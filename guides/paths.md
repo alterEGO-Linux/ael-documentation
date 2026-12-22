@@ -1,8 +1,11 @@
 <!--
-# AEL//documentation / Guides / Path 
-# author  : Pascal Malouin (https://github.com/EGOUID0)
-# project : https://github.com/alterEGO-Linux/ael-documentation
-# created : 2026-09-15
+# --------------------------------------------------------------------------- #
+# [paths.md] AEL//documentation / Guides / Path                               #
+# --------------------------------------------------------------------------- #
+# author  : Pascal Malouin (https://github.com/EGOUID0)                       #
+# created : 2026-09-15                                                        #
+# project : https://github.com/alterEGO-Linux/ael-documentation               #
+# --------------------------------------------------------------------------- #
 -->
 
 # Paths
